@@ -1,0 +1,74 @@
+* {
+  margin: 10px;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  background-color: rgb(255, 217, 112);
+  height: 300px;
+  margin: 20px;
+}
+
+.bg {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 30px;
+  padding-left: 20px;
+}
+
+.title {
+  font-size: 70px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  color: rgb(74, 69, 69);
+}
+
+.subtitle {
+  font-size: 30px;
+  padding-top: 20px;
+  color: rgb(166, 138, 104);
+}
+
+.foods__list {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.foods__card {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  width: 200px;
+  background: #ddd4d4;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.foods__card button {
+  margin-top: 10px;
+  padding: 5px 10px;
+  width: 100px;
+  border-radius: 5px;
+  background-color: rgb(237, 185, 185);
+  cursor: pointer;
+}
+.foods__card button:hover {
+  background-color: rgb(198, 227, 162);
+}
+
+.food_card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  width: 120px;
+}
+
+.add_card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  cursor: pointer;
+  background: #eee;
+}/*# sourceMappingURL=main.css.map */
